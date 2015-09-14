@@ -34,7 +34,7 @@ fi
 # Prevent me being stupid with master
 cur_branch=$(git symbolic-ref HEAD | sed -e 's,.*/\(.*\),\1,')
 if [ "$cur_branch" == "master" ]; then
-    read -p "WARNING: PUSH TO MASTER? (y/n)" -n 1 -r < /dev/tty
+    read -p "WARNING: PUSH TO MASTER? (y/n) " -n 1 -r < /dev/tty
     echo
     if [ "${REPLY,,}" == "y"]; then
         exit 0 # push will execute
