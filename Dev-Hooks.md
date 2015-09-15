@@ -2,7 +2,7 @@ I may be a bit of a derp regarding pushing sometimes. So I am going to start usi
 
 pre-push
 ```bash
-#!/bin/sh                                                                                                         
+#!/usr/bin/env bash                                                                          
 
 # An example hook script to verify what is about to be pushed.  Called by "git
 # push" after it has checked the remote status, but before anything has been
